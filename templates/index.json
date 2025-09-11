@@ -54,7 +54,7 @@
             "subheading": "",
             "title": "",
             "button_1_text": "",
-            "button_1_link": "shopify://pages/razors-for-men",
+            "button_1_link": "shopify://pages/razors-for-men-1",
             "button_2_text": "",
             "button_2_link": ""
           }
@@ -760,17 +760,6 @@
     },
     "165658871236433278": {
       "type": "apps",
-      "blocks": {
-        "9b2832ec-dd09-48ad-a36a-f404910272d5": {
-          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
-          "settings": {
-            "html_area": ""
-          }
-        }
-      },
-      "block_order": [
-        "9b2832ec-dd09-48ad-a36a-f404910272d5"
-      ],
       "settings": {
         "include_margins": false,
         "evm_widgets": false
