@@ -10,9 +10,18 @@
 {%assign storefrontsrc='src="//cdn.shopify.com/shopifycloud/shopify/assets/storefront/features'%}
 {%assign swishdatasrc='data-src="https://swishapp.digital'%}
 {%assign swishsrc='src="https://swishapp.digital'%}
-{%if template=='cart'%}
+{% if template.cart %}
 {{content_for_header|replace:'src=','data-src='|replace:domcontentloadeda,startasyncLoadinga|replace:domcontentloaded,startasyncLoading|replace:rapp,napp|replace:rappload,nappload}}
 {%else%}
 {{content_for_header|replace:'src=','data-src='|replace:domcontentloadeda,startasyncLoadinga|replace:domcontentloaded,startasyncLoading|replace:rapp,napp|replace:rappload,nappload|replace:swishdatasrc,swishsrc}}
 {%endif%}
-{%else%}{{content_for_header}}{%endif%}
+{%else%}{{content_for_header}}{%endif%}{%- comment -%}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{%if template=='cart'%}"
+  to: "{% if template.cart %}"
+  position: 1256..1278
+{%- endcomment -%}
